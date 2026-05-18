@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MiNuevoHogar</string>
+    <string name="prueba">Hola Belén</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="title_activity_home_paciente">HomePaciente</string>
+    <string name="hp_personal_info">Información Personal</string>
+    <string name="hp_historial_citas">Historial de Citas</string>
+    <string name="hp_pruebas_pdtes">Pruebas Pendientes</string>
+    <string name="hp_pedir_cita">Pedir Cita</string>
+    <string name="hp_tto_atual">Tratamiento Actual</string>
+    <string name= "home">Principal</string>
+    <string name= "opciones">Otras Opciones</string>
+    <string name= "cerrar_sesion">Cerrar Sesion</string>
+</resources>
